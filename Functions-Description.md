@@ -6,7 +6,7 @@
 
 `crop()`([rivuletpy/utils/io.py](https://github.com/wkkxixi/rivuletpy/blob/master/rivuletpy/utils/io.py)): crop the original image into a smaller one
 
-`tracer = R2Tracer()`(rivuletpy/trace.py): to use methods of R2Tracer to do back-tracking
+`tracer = R2Tracer()`([rivuletpy/trace.py](https://github.com/wkkxixi/rivuletpy/blob/master/rivuletpy/trace.py)): to use methods of R2Tracer to do back-tracking
 
 `tracer.trace()`(rivuletpy/trace.py/class R2Tracer): The main entry for Rivulet2
 
