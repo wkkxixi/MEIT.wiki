@@ -4,7 +4,7 @@
 
 `show_logo()`([apps/rtrace](https://github.com/wkkxixi/rivuletpy/blob/master/rivuletpy/trace.py)): show rivulet2 welcome message
 
-`crop()`(rivuletpy/utils/io.py): crop the original image into a smaller one
+`crop()`([rivuletpy/utils/io.py](https://github.com/wkkxixi/rivuletpy/blob/master/rivuletpy/utils/io.py)): crop the original image into a smaller one
 
 `tracer = R2Tracer()`(rivuletpy/trace.py): to use methods of R2Tracer to do back-tracking
 
