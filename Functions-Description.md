@@ -2,7 +2,7 @@
 
 => apps/rtrace
 
-`show_logo()`(apps/rtrace): show rivulet2 welcome message
+`show_logo()`([apps/rtrace](https://github.com/wkkxixi/rivuletpy/blob/master/rivuletpy/trace.py)): show rivulet2 welcome message
 
 `crop()`(rivuletpy/utils/io.py): crop the original image into a smaller one
 
