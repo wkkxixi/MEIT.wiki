@@ -1,5 +1,5 @@
 `sh quicktest.sh`
-[IO](https://github.com/wkkxixi/rivuletpy/blob/master/rivuletpy/utils/io.py)
+
 => apps/rtrace
 
 `show_logo()`(apps/rtrace): show rivulet2 welcome message
