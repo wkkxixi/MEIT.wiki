@@ -64,7 +64,7 @@
 
 ==============>`branch.add()`([rivuletpy/trace.py/class R2Branch](https://github.com/wkkxixi/rivuletpy/blob/master/rivuletpy/trace.py)): make source node (radius:1) the head of the branch
 
-==============>**Loop for 1 back-tracking iteration(this branch) ; do some check**
+==============>**Loop for 1 back-tracking iteration(this branch) ; stopping criteria**
 
 ===================>`tracer._step(branch)`([rivuletpy/trace.py/class R2Tracer](https://github.com/wkkxixi/rivuletpy/blob/master/rivuletpy/trace.py)): back tracking new point
 
